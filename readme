@@ -1,0 +1,28 @@
+hello, Soy Eddie, esto fue un reto de un gran amigo programador para conocer mas afondo
+las interfaces, clases, con factory method, este menu/paseo de mascotas, a sido muy enriquecedor para mis bases
+aprender patrones y entender mas a fondo de abstraccion entre muchas otras cosas, me fascino, me la pase tan bien haciendolo
+que hasta escribi  esto.
+
+
+
+
+
+
+para iniciar el proyecto
+
+para los paquetes
+npm init -y
+
+tener los paquetes para correr ts
+
+npm install typescript ts-node @types/node --save-dev
+
+iniciar
+
+npx tsc --init
+
+
+y en la terminar 
+npx ts-node {nombre del archivo}
+recordar entrar a npx ts-node logic/main.ts
+
